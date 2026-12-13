@@ -72,7 +72,14 @@ jobs:
             database: pgsql
           - php: '8.4'
             moodle-branch: 'MOODLE_502_STABLE'
-            database: mariadb            
+            database: mariadb
+          # Moodle 5.3 — PHP 8.3, 8.4
+          - php: '8.3'
+            moodle-branch: 'MOODLE_503_STABLE'
+            database: pgsql
+          - php: '8.4'
+            moodle-branch: 'MOODLE_503_STABLE'
+            database: mariadb
 
     steps:
       - name: Check out repository code
